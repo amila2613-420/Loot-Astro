@@ -1,0 +1,63 @@
+---
+import { Star } from 'lucide-astro';
+
+const testimonials = [
+  {
+    name: "Alex 'Shooter' K.",
+    role: "Pro Gamer",
+    quote: "LootDrop is my go-to for skins. Instant delivery every single time.",
+    rating: 5,
+    avatar: "https://picsum.photos/seed/alex/100/100"
+  },
+  {
+    name: "Sarah Jenkins",
+    role: "Streamer",
+    quote: "The prices are unbeatable and the support team is super helpful.",
+    rating: 5,
+    avatar: "https://picsum.photos/seed/sarah/100/100"
+  },
+  {
+    name: "Mike Ross",
+    role: "Casual Player",
+    quote: "Finally a legit site for game keys. No more sketchy marketplaces.",
+    rating: 5,
+    avatar: "https://picsum.photos/seed/mike/100/100"
+  }
+];
+---
+
+<section id="testimonials" class="py-24 bg-surface/30 border-y border-white/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold font-display mb-4">Player Reviews</h2>
+      <p class="text-gray-400">Join thousands of satisfied gamers.</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      {testimonials.map((testimonial) => (
+        <div class="p-8 rounded-2xl bg-background border border-white/5 relative">
+          <div class="flex gap-1 text-accent mb-6">
+            {[...Array(testimonial.rating)].map(() => (
+              <Star class="w-4 h-4 fill-current" />
+            ))}
+          </div>
+          
+          <p class="text-gray-300 mb-8 leading-relaxed">"{testimonial.quote}"</p>
+          
+          <div class="flex items-center gap-4">
+            <img 
+              src={testimonial.avatar} 
+              alt={testimonial.name}
+              class="w-10 h-10 rounded-full object-cover ring-2 ring-white/10"
+              referrerpolicy="no-referrer"
+            />
+            <div>
+              <div class="font-bold text-white text-sm">{testimonial.name}</div>
+              <div class="text-xs text-gray-500">{testimonial.role}</div>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,23 @@
+---
+import { ArrowRight } from 'lucide-astro';
+---
+
+<section class="py-32 relative overflow-hidden">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+    <h2 class="text-4xl md:text-6xl font-bold font-display mb-6 tracking-tight">
+      Ready to Upgrade Your Game?
+    </h2>
+    <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
+      Don't settle for default skins. Join the elite and customize your experience today.
+    </p>
+    
+    <a href="#products" class="inline-flex items-center gap-2 bg-white text-black hover:bg-gray-200 px-8 py-4 rounded-xl font-bold text-lg transition-all hover:scale-105">
+      Start Shopping
+      <ArrowRight class="w-5 h-5" />
+    </a>
+  </div>
+  
+  <!-- Background effects -->
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 rounded-full blur-[120px] -z-10"></div>
+  <div class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay pointer-events-none"></div>
+</section>
